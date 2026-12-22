@@ -1,6 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "folders": ["../../../../etc"],
+  "folders": ["etcdir"],
   "excludeFolders": [],
   "excludeFiles": []
 }
